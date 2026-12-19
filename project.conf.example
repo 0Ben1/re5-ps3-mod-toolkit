@@ -1,0 +1,30 @@
+# Copy to `project.conf` (git-ignored) after importing your Resident Evil 5 PS3 dump.
+
+# Path to the untouched clean JB folder (contains PS3_GAME/ and PS3_DISC.SFB).
+# Leave empty to auto-detect $HOME/Games/ps3/games/RE5_*_clean.
+CLEAN_GAME_DIR=""
+
+# Target disc Title ID (Gold Edition strongly recommended — Versus 4P stack is on disc):
+#   BLUS30491 = Resident Evil 5: Gold Edition (USA)
+#   BLES00816 = Resident Evil 5: Gold Edition (EUR)
+#   BLUS30270 = Resident Evil 5 (USA, requires v2.00+ update + Versus DLC)
+#   BLES00485 = Resident Evil 5 (EUR, requires v2.00+ update + Versus DLC)
+TITLE_ID=""
+
+# RPCS3 PPU hash of the decrypted target EBOOT.BIN (grabbed from RPCS3.log after first boot).
+# Format: PPU-<40 lowercase hex chars>
+PPU_HASH=""
+
+# Optional update EBOOT override under RPCS3 dev_hdd0/game/<TITLE_ID>/USRDIR/EBOOT.BIN.
+# Set to "1" in decrypt-eboot.sh via --update when targeting an installed title update.
+USE_UPDATE_EBOOT="0"
+
+# Base address for freestanding PPC64 injected payload segment (TBD once EBOOT.ELF layout is inspected).
+PAYLOAD_BASE_ADDR="0x01B00000"
+
+# RPCS3 GDB server endpoint (matches ~/.config/rpcs3/config.yml default).
+RPCS3_GDB_HOST="127.0.0.1"
+RPCS3_GDB_PORT="2345"
+
+# Bound Mesa shader cache size on shared-VRAM systems.
+MESA_SHADER_CACHE_MAX_SIZE="512M"

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+game/
+work/
+mods/
+build/
+project.conf
+*.iso
+*.ISO
+*.pkg
+*.BIN
+*.ELF
+*.elf
+*.o
+*.bin
